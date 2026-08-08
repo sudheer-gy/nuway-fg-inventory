@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NuWay FG Inventory</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+      body {
+        background: #080A10;
+        color: #E8EDF5;
+        font-family: 'Inter', system-ui, sans-serif;
+        font-size: 14px;
+        line-height: 1.5;
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+      }
+
+      #root { min-height: 100vh; }
+
+      /* Form elements */
+      input, select, textarea {
+        background: #1E2336;
+        border: 1px solid rgba(255,255,255,0.10);
+        border-radius: 8px;
+        color: #E8EDF5;
+        font-family: 'Inter', system-ui, sans-serif;
+        font-size: 13px;
+        outline: none;
+        transition: border-color 0.15s, box-shadow 0.15s;
+      }
+      input:focus, select:focus { 
+        border-color: #4F8EF7; 
+        box-shadow: 0 0 0 3px rgba(79,142,247,0.12); 
+      }
+      select option { background: #161A25; }
+      input::placeholder { color: #4A5568; }
+
+      /* Scrollbars */
+      ::-webkit-scrollbar { width: 5px; height: 5px; }
+      ::-webkit-scrollbar-track { background: #0F1219; }
+      ::-webkit-scrollbar-thumb { background: #252C42; border-radius: 3px; }
+      ::-webkit-scrollbar-thumb:hover { background: #2E3650; }
+
+      /* Table hover */
+      tbody tr:hover { background: rgba(79,142,247,0.04) !important; }
+
+      /* Animations */
+      @keyframes slideIn {
+        from { transform: translateX(20px); opacity: 0; }
+        to   { transform: translateX(0);    opacity: 1; }
+      }
+
+      /* Selection */
+      ::selection { background: rgba(79,142,247,0.25); }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
